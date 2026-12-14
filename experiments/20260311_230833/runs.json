@@ -1,0 +1,86 @@
+[
+  {
+    "variant": "curriculum_vectorized",
+    "seed": 0,
+    "num_envs": 32,
+    "use_curriculum": true,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_vectorized/seed_0"
+  },
+  {
+    "variant": "curriculum_vectorized",
+    "seed": 1,
+    "num_envs": 32,
+    "use_curriculum": true,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_vectorized/seed_1"
+  },
+  {
+    "variant": "curriculum_vectorized",
+    "seed": 2,
+    "num_envs": 32,
+    "use_curriculum": true,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_vectorized/seed_2"
+  },
+  {
+    "variant": "no_curriculum_vectorized",
+    "seed": 0,
+    "num_envs": 32,
+    "use_curriculum": false,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_vectorized/seed_0"
+  },
+  {
+    "variant": "no_curriculum_vectorized",
+    "seed": 1,
+    "num_envs": 32,
+    "use_curriculum": false,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_vectorized/seed_1"
+  },
+  {
+    "variant": "no_curriculum_vectorized",
+    "seed": 2,
+    "num_envs": 32,
+    "use_curriculum": false,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_vectorized/seed_2"
+  },
+  {
+    "variant": "curriculum_single_env",
+    "seed": 0,
+    "num_envs": 1,
+    "use_curriculum": true,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_single_env/seed_0"
+  },
+  {
+    "variant": "curriculum_single_env",
+    "seed": 1,
+    "num_envs": 1,
+    "use_curriculum": true,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_single_env/seed_1"
+  },
+  {
+    "variant": "curriculum_single_env",
+    "seed": 2,
+    "num_envs": 1,
+    "use_curriculum": true,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_single_env/seed_2"
+  },
+  {
+    "variant": "no_curriculum_single_env",
+    "seed": 0,
+    "num_envs": 1,
+    "use_curriculum": false,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_single_env/seed_0"
+  },
+  {
+    "variant": "no_curriculum_single_env",
+    "seed": 1,
+    "num_envs": 1,
+    "use_curriculum": false,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_single_env/seed_1"
+  },
+  {
+    "variant": "no_curriculum_single_env",
+    "seed": 2,
+    "num_envs": 1,
+    "use_curriculum": false,
+    "run_dir": "/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_single_env/seed_2"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "curriculum_single_env",
+    "seed": 0,
+    "num_envs": 1,
+    "use_curriculum": true,
+    "run_dir": "experiments/20260311_225305/curriculum_single_env/seed_0"
+  },
+  {
+    "variant": "curriculum_single_env",
+    "seed": 1,
+    "num_envs": 1,
+    "use_curriculum": true,
+    "run_dir": "experiments/20260311_225305/curriculum_single_env/seed_1"
+  },
+  {
+    "variant": "curriculum_single_env",
+    "seed": 2,
+    "num_envs": 1,
+    "use_curriculum": true,
+    "run_dir": "experiments/20260311_225305/curriculum_single_env/seed_2"
+  },
+  {
+    "variant": "no_curriculum_single_env",
+    "seed": 0,
+    "num_envs": 1,
+    "use_curriculum": false,
+    "run_dir": "experiments/20260311_225305/no_curriculum_single_env/seed_0"
+  },
+  {
+    "variant": "no_curriculum_single_env",
+    "seed": 1,
+    "num_envs": 1,
+    "use_curriculum": false,
+    "run_dir": "experiments/20260311_225305/no_curriculum_single_env/seed_1"
+  },
+  {
+    "variant": "no_curriculum_single_env",
+    "seed": 2,
+    "num_envs": 1,
+    "use_curriculum": false,
+    "run_dir": "experiments/20260311_225305/no_curriculum_single_env/seed_2"
+  }
+]

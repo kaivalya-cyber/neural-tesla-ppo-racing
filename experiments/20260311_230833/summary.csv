@@ -1,0 +1,13 @@
+variant,seed,num_envs,use_curriculum,episodes,final_reward_mean_10,final_length_mean_10,final_crash_free_mean_10,curriculum_first_advance_episode,final_curriculum_level,metrics_path,threshold_20_episode,threshold_40_episode,threshold_60_episode,threshold_80_episode,threshold_100_episode
+curriculum_vectorized,0,32,True,1000,156.73083,415.6,0.1,172.0,0.7,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_vectorized/seed_0/logs/metrics.csv,357.0,505.0,686.0,,
+curriculum_vectorized,1,32,True,1000,287.54834,748.9,0.7,476.0,0.6,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_vectorized/seed_1/logs/metrics.csv,643.0,785.0,950.0,,
+curriculum_vectorized,2,32,True,1000,42.243700000000004,153.8,0.0,178.0,0.75,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_vectorized/seed_2/logs/metrics.csv,349.0,512.0,698.0,,
+no_curriculum_vectorized,0,32,False,1000,30.2029,244.3,0.0,,0.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_vectorized/seed_0/logs/metrics.csv,,,,,
+no_curriculum_vectorized,1,32,False,1000,1.5267500000000007,100.1,0.0,,0.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_vectorized/seed_1/logs/metrics.csv,,,,,
+no_curriculum_vectorized,2,32,False,1000,26.42481,223.5,0.0,,0.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_vectorized/seed_2/logs/metrics.csv,,,,,
+curriculum_single_env,0,1,True,1000,58.02166000000001,276.3,0.1,16.0,1.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_single_env/seed_0/logs/metrics.csv,36.0,54.0,70.0,108.0,285.0
+curriculum_single_env,1,1,True,1000,44.36835,166.6,0.0,25.0,1.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_single_env/seed_1/logs/metrics.csv,36.0,47.0,57.0,110.0,170.0
+curriculum_single_env,2,1,True,1000,77.03644,222.5,0.0,9.0,1.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/curriculum_single_env/seed_2/logs/metrics.csv,23.0,49.0,55.0,68.0,218.0
+no_curriculum_single_env,0,1,False,1000,392.97512,945.7,0.8,,0.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_single_env/seed_0/logs/metrics.csv,,,,,
+no_curriculum_single_env,1,1,False,1000,334.4703,798.8,0.6,,0.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_single_env/seed_1/logs/metrics.csv,,,,,
+no_curriculum_single_env,2,1,False,1000,419.0871599999999,926.9,0.7,,0.0,/Users/kaivalyasingh/Downloads/rl_neural_tesla/experiments/20260311_230833/no_curriculum_single_env/seed_2/logs/metrics.csv,,,,,

@@ -1,0 +1,5 @@
+variant,threshold_20_episode_mean,threshold_20_episode_std,threshold_40_episode_mean,threshold_40_episode_std,threshold_60_episode_mean,threshold_60_episode_std,threshold_80_episode_mean,threshold_80_episode_std,threshold_100_episode_mean,threshold_100_episode_std
+curriculum_vectorized,449.6666666666667,167.47935196116964,600.6666666666666,159.67571303530582,778.0,149.0771612286738,,,,
+no_curriculum_vectorized,,,,,,,,,,
+curriculum_single_env,31.666666666666668,7.505553499465135,50.0,3.605551275463989,60.666666666666664,8.144527815247079,95.33333333333333,23.692474191889147,224.33333333333334,57.76100183803371
+no_curriculum_single_env,,,,,,,,,,

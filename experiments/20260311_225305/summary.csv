@@ -1,0 +1,6 @@
+variant,seed,num_envs,use_curriculum,episodes,final_reward_mean_10,final_length_mean_10,final_crash_free_mean_10,curriculum_first_advance_episode,final_curriculum_level,metrics_path
+curriculum_single_env,1,1,True,500,192.59054,485.1,0.2,39.0,1.0,experiments/20260311_225305/curriculum_single_env/seed_1/logs/metrics.csv
+curriculum_single_env,2,1,True,500,35.17638,123.0,0.0,7.0,1.0,experiments/20260311_225305/curriculum_single_env/seed_2/logs/metrics.csv
+no_curriculum_single_env,0,1,False,500,343.90532,782.0,0.7,,0.0,experiments/20260311_225305/no_curriculum_single_env/seed_0/logs/metrics.csv
+no_curriculum_single_env,1,1,False,500,94.17589000000001,243.7,0.1,,0.0,experiments/20260311_225305/no_curriculum_single_env/seed_1/logs/metrics.csv
+no_curriculum_single_env,2,1,False,500,332.48807,835.6,0.6,,0.0,experiments/20260311_225305/no_curriculum_single_env/seed_2/logs/metrics.csv
